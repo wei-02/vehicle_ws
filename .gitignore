@@ -1,0 +1,17 @@
+# ROS/catkin build outputs
+build/
+devel/
+install/
+log/
+logs/
+.catkin_tools/
+
+# Local editor and machine state
+/.vscode/
+/.idea/
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.py[cod]

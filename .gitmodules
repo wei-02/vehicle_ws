@@ -1,0 +1,3 @@
+[submodule "src/ego-planner-for-ground-robot"]
+	path = src/ego-planner-for-ground-robot
+	url = https://github.com/Forrest-Z/ego-planner-for-ground-robot.git
